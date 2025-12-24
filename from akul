@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Merry Christmas Pragya 🎄❤</title>
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#1f1c2c,#928dab);
+    font-family:'Segoe UI',sans-serif;
+    color:white;
+    text-align:center;
+    overflow:hidden;
+}
+.card{
+    background:rgba(255,255,255,0.18);
+    padding:45px;
+    border-radius:25px;
+    box-shadow:0 0 40px rgba(0,0,0,0.4);
+    animation:fadeIn 2s ease;
+    max-width:350px;
+}
+h1{
+    font-size:2.6rem;
+    margin-bottom:15px;
+}
+p{
+    font-size:1.15rem;
+    line-height:1.7;
+}
+.signature{
+    margin-top:20px;
+    font-style:italic;
+    font-size:1.1rem;
+}
+button{
+    margin-top:25px;
+    padding:14px 30px;
+    font-size:1rem;
+    border:none;
+    border-radius:30px;
+    background:#ff4b5c;
+    color:white;
+    cursor:pointer;
+    box-shadow:0 0 15px rgba(255,75,92,0.6);
+}
+button:hover{
+    background:#ff1f3a;
+}
+@keyframes fadeIn{
+    from{opacity:0;transform:translateY(30px);}
+    to{opacity:1;transform:translateY(0);}
+}
+.snow{
+    position:fixed;
+    top:-10px;
+    color:white;
+    animation:snowfall linear infinite;
+}
+@keyframes snowfall{
+    to{transform:translateY(110vh);}
+}
+.heart{
+    position:fixed;
+    bottom:-20px;
+    color:#ff4b5c;
+    animation:floatUp linear infinite;
+}
+@keyframes floatUp{
+    to{transform:translateY(-110vh);opacity:0;}
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>🎄 Merry Christmas Pragya 🎄</h1>
+    <p>
+        Is Christmas sirf ek hi wish hai ✨<br>
+        Tum hamesha muskurati raho 😊<br><br>
+        Chahe situation jaisi bhi ho,<br>
+        mera saath hamesha tumhare saath hai ❤
+    </p>
+    <button onclick="surprise()">Click for Surprise 🎁</button>
+    <div class="signature">
+        — From Akul ❤
+    </div>
+</div>
+
+<audio id="music" loop>
+  <source src="https://www.bensound.com/bensound-music/bensound-love.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function surprise(){
+    document.getElementById("music").play();
+    alert("🎁 Pragya, tum meri life ki sabse pyari Christmas gift ho ❤");
+}
+
+for(let i=0;i<60;i++){
+    let snow=document.createElement("div");
+    snow.className="snow";
+    snow.innerHTML="❄";
+    snow.style.left=Math.random()*100+"vw";
+    snow.style.animationDuration=(Math.random()*3+2)+"s";
+    snow.style.fontSize=(Math.random()*10+10)+"px";
+    document.body.appendChild(snow);
+}
+
+for(let i=0;i<25;i++){
+    let heart=document.createElement("div");
+    heart.className="heart";
+    heart.innerHTML="❤";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.animationDuration=(Math.random()*4+3)+"s";
+    heart.style.fontSize=(Math.random()*10+15)+"px";
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
